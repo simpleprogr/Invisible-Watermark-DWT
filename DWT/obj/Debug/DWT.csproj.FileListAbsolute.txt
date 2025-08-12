@@ -1,0 +1,40 @@
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\bin\Debug\DWT.exe.config
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.csprojResolveAssemblyReference.cache
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.Main.resources
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.Properties.Resources.resources
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.Watermarking.resources
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.csproj.GenerateResource.Cache
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\bin\Debug\DWT.exe
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\bin\Debug\DWT.pdb
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.exe
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.pdb
+C:\Users\Rudi\AppData\Local\Temporary Projects\DWT\obj\Debug\DWT.Ekstraksi.resources
+C:\Users\Rudi\Documents\Visual Studio 2012\Projects\DWT\DWT\bin\Debug\DWT.exe.config
+C:\Users\Rudi\Documents\Visual Studio 2012\Projects\DWT\DWT\obj\Debug\DWT.exe
+C:\Users\Rudi\Documents\Visual Studio 2012\Projects\DWT\DWT\obj\Debug\DWT.pdb
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\bin\Debug\DWT.exe.config
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.exe
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.pdb
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\bin\Debug\DWT.exe
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\bin\Debug\DWT.pdb
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.csprojResolveAssemblyReference.cache
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.Ekstraksi.resources
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.Main.resources
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.Properties.Resources.resources
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.Watermarking.resources
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.csproj.GenerateResource.Cache
+D:\SKRIPSI\Skripsi 2020-2021\Juendi\Program\DWT\DWT\obj\Debug\DWT.Tentang.resources
+E:\New Skripsi\2024\Akbar\DWT\DWT\bin\Debug\DWT.exe.config
+E:\New Skripsi\2024\Akbar\DWT\DWT\bin\Debug\DWT.exe
+E:\New Skripsi\2024\Akbar\DWT\DWT\bin\Debug\DWT.pdb
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.csprojAssemblyReference.cache
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.Ekstraksi.resources
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.Main.resources
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.Properties.Resources.resources
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.Tentang.resources
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.Watermarking.resources
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.csproj.GenerateResource.cache
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.csproj.CoreCompileInputs.cache
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.exe
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.pdb
+E:\New Skripsi\2024\Akbar\DWT\DWT\obj\Debug\DWT.Evaluasi.resources
